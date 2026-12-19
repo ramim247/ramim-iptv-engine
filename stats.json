@@ -1,15 +1,15 @@
 {
-    "last_updated": "2026-12-18 21:39:56 UTC",
-    "total_live": 11200,
-    "total_bd_india": 537,
-    "total_dead": 16992,
+    "last_updated": "2026-12-19 20:56:53 UTC",
+    "total_live": 11227,
+    "total_bd_india": 528,
+    "total_dead": 17057,
     "categories": {
-        "Entertainment": 4235,
-        "Other": 4148,
-        "Sports": 440,
-        "News": 1379,
+        "Entertainment": 4224,
+        "Other": 4169,
+        "Sports": 448,
+        "News": 1389,
         "Kids": 123,
-        "Movies": 211,
-        "Music": 85
+        "Movies": 216,
+        "Music": 80
     }
 }
